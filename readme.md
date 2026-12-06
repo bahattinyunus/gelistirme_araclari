@@ -159,3 +159,7 @@ Hemen bir **Pull Request** gönderin veya **Issue** açın!
 **Lisans:** [MIT](LICENSE)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
