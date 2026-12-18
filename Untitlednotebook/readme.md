@@ -49,7 +49,6 @@ Selam! Sen artık kağıt-kalem günlerinde değilsin.
   2. İkinci
   ```
 * Link: `[Google](https://www.google.com)`
-* Görsel: `![Alt metin](resim_url)`
 
 ---
 

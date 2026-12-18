@@ -172,12 +172,13 @@ app.use((err, req, res, next) => {
   });
 });
 
-// Sunucuyu başlat
-app.listen(PORT, () => {
-  console.log(`🚀 Todo API sunucusu ${PORT} portunda çalışıyor`);
-  console.log(`📍 http://localhost:${PORT}/api/todos`);
-  console.log(`💚 Health check: http://localhost:${PORT}/health`);
-});
+// Sunucuyu yalnızca doğrudan çalıştırıldığında başlat; testler app'i import edebilir.
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`🚀 Todo API sunucusu ${PORT} portunda çalışıyor`);
+    console.log(`📍 http://localhost:${PORT}/api/todos`);
+    console.log(`💚 Health check: http://localhost:${PORT}/health`);
+  });
+}
 
 module.exports = app;
-
